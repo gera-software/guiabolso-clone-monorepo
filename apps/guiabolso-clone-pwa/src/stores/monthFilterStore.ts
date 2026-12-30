@@ -12,6 +12,19 @@ export const useMonthFilterStore = defineStore('monthFilter', () => {
         const monthFilter = ref(currentMonth)
 
         const monthOptions = [
+            { text: "Dezembro/27", value: "12-2027" },
+            { text: "Novembro/27", value: "11-2027" },
+            { text: "Outubro/27", value: "10-2027" },
+            { text: "Setembro/27", value: "09-2027" },
+            { text: "Agosto/27", value: "08-2027" },
+            { text: "Julho/27", value: "07-2027" },
+            { text: "Junho/27", value: "06-2027" },
+            { text: "Maio/27", value: "05-2027" },
+            { text: "Abril/27", value: "04-2027" },
+            { text: "Março/27", value: "03-2027" },
+            { text: "Fevereiro/27", value: "02-2027" },
+            { text: "Janeiro/27", value: "01-2027" },
+                
             { text: "Dezembro/26", value: "12-2026" },
             { text: "Novembro/26", value: "11-2026" },
             { text: "Outubro/26", value: "10-2026" },
