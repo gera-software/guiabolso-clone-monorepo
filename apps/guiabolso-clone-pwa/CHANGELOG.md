@@ -1,5 +1,11 @@
 # guiabolso-clone-pwa
 
+## 1.6.5
+
+### Patch Changes
+
+- Support for 2027 months in selection filters
+
 ## 1.6.4
 
 ### Patch Changes
